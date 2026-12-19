@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_description">Lets Jarvis read what is on your screen and tap, type, scroll and go back for you when you give it a voice command. Jarvis only acts when you speak to it.</string>
+</resources>
